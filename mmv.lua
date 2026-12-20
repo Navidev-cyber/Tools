@@ -1,1 +1,2 @@
-loadstring(game:HttpGet("https://api.pastes.dev/r3D4nBjWDl"))("wvg09qtc0e84")
+
+loadstring(game:HttpGet("https://api.pastes.dev/57bnJoOjQl"))("h5qltb2qj0g8")
